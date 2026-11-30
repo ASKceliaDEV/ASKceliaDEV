@@ -1,8 +1,4 @@
 
-- 👀 I’m interested in COMPUTER SCIENCE
-- 🌱 I’m currently learning coding
-- 💞️ I am looking to collaborate with a community rich in knowledge
-- 📫 How to reach me : DISCORD user: celiadev
 <h1 align="center">Hi, I'm Celia 👋</h1>
  
 <p align="center">
@@ -14,9 +10,10 @@
  
 - 🎓 Computer Science student at Université Mouloud Mammeri de Tizi Ouzou
 - 🌐 I build full-stack web apps, from the database to the interface
-- 📊 I also work on data and machine learning projects, especially in the health domain
+- 📊 I also work on data and machine learning projects,
+- 💞️ I am looking to collaborate with a community rich in knowledge
 - 🤝 **Founding member** of the **MIRAI** student club, where I build tools for awareness events
-- 🌱 Currently learning: big data, networks and cybersecurity
+- 🌱 Currently learning: big data and creating IA models
 ## 🛠️ Tech stack
  
 **Frontend**
@@ -66,6 +63,7 @@
  
 - 💼 LinkedIn: www.linkedin.com/in/celia-mebarki-160922419
 - 📧 Email: celia.mebarki@fs.ummto.dz celiamebarki2003@gmail.com
+- 📫 DISCORD user: celiadev
 <p align="center">
   <i>Always learning, always building. 🛠️</i>
 </p>
